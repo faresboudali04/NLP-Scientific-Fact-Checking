@@ -1,0 +1,12 @@
+numpy==2.3.5
+scipy==1.17.0
+pandas==2.2.3
+scikit-learn==1.8.0
+joblib==1.5.3
+torch==2.8.0
+transformers==4.53.3
+streamlit==1.48.1
+nbformat==5.11.1
+nbclient==0.11.0
+ipykernel==7.4.0
+matplotlib==3.10.8

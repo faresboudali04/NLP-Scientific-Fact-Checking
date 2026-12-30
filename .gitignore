@@ -1,0 +1,16 @@
+data/*.jsonl
+data/*.gz
+artifacts/
+*.bin
+*.pt
+*.safetensors
+*.joblib
+*.npy
+.venv/
+.env*
+!.env.example
+__pycache__/
+.ipynb_checkpoints/
+.streamlit/secrets.toml
+.vscode/
+.DS_Store
